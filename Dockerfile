@@ -17,7 +17,7 @@
 #limitations under the License.
 ##########################################################
 
-FROM golang:1.26.12 as gobuilder
+FROM --platform=$BUILDPLATFORM golang:1.26.12 as gobuilder
 
 ARG TARGETOS
 ARG TARGETARCH
